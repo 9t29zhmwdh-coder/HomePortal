@@ -3,6 +3,21 @@
 All notable changes to HomePortal will be documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [2.0.8] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v2.0.7, each with green checks:
+
+- security(deps): pillow 13, certifi und opentelemetry anheben (#79)
+- ci(dependabot): monatlich und gruppiert (#78)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#75)
+- chore(deps): fastapi 0.143.1, pillow-heif 1.8.1, tzdata 2026.5 mit neuen Locks (#80)
+- chore(docker): bump nginx from alpine to alpine (#76)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#81)
+
+---
+
 ## [2.0.7] - 2026-10-12
 
 ### Changed
